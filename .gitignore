@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Arduino / VSCode
+.arduino
+.vscode/
+*.ino.cache
+
+# Build output
+build/
+*.hex
+*.bin
+
+# Serial logs
+*.log
+
